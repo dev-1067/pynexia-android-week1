@@ -11,6 +11,5 @@
     <string name="lifecycle_title">Activity lifecycle</string>
     <string name="lifecycle_hint">Leave the app and come back, or rotate the screen, to see the callbacks fire.</string>
     <string name="log_empty">Waiting for callbacks…</string>
-    <string name="log_line">%1$s  %2$s()</string>
     <string name="clear_log">Clear</string>
 </resources>

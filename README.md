@@ -41,24 +41,26 @@ platform 34 and build-tools 34.0.0; Android Studio supplies both.
 
 ## Tests
 
-Projects 2, 3 and 4 have JUnit tests over the logic that does not depend on the
-Android framework:
+All four projects have JUnit tests over the logic that does not depend on the
+Android framework — 25 tests in total:
 
-| Project | Covers |
-|---|---|
-| BMI Calculator | the four WHO band boundaries, and one worked example |
-| Sign-Up App | name, phone, password and confirmation rules |
-| Simple Login App | credential matching, including case handling |
+| Project | Tests | Covers |
+|---|---|---|
+| Splash Screen App | 10 | log ordering, clearing, and the rotation round trip |
+| BMI Calculator | 5 | the four WHO band boundaries, and one worked example |
+| Sign-Up App | 6 | name, phone, password and confirmation rules |
+| Simple Login App | 4 | credential matching, including case handling |
 
 Run them with `gradlew test` inside a project folder, or from Android Studio by
 right-clicking the `test` source set.
 
 ## A note on how these are written
 
-The logic that can be separated from the UI has been: `BmiCategory`,
-`SignUpValidator` and `DemoAccount` are plain Kotlin with no view references, so
-each rule can be read and tested on its own, and the activities are left with
-the single job of moving values between the screen and those rules.
+The logic that can be separated from the UI has been: `LifecycleLog`,
+`BmiCategory`, `SignUpValidator` and `DemoAccount` are plain Kotlin with no view
+references, so each rule can be read and tested on its own, and the activities
+are left with the single job of moving values between the screen and those
+rules — receiving a callback, carrying a Bundle, showing an error.
 
 The validation runs every rule before returning rather than stopping at the
 first failure, so a user sees all of their mistakes at once rather than fixing
