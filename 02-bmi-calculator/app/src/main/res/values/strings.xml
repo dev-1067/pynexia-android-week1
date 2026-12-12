@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BMI Calculator</string>
+    <string name="subtitle">Enter your height and weight to see your Body Mass Index.</string>
+    <string name="cd_app_logo">App logo</string>
+
+    <string name="hint_height">Height</string>
+    <string name="hint_weight">Weight</string>
+    <string name="unit_cm">cm</string>
+    <string name="unit_kg">kg</string>
+
+    <string name="action_calculate">Calculate BMI</string>
+    <string name="action_reset">Reset</string>
+
+    <string name="error_required">This field is required</string>
+    <string name="error_height_range">Enter a height between %1$d and %2$d cm</string>
+    <string name="error_weight_range">Enter a weight between %1$d and %2$d kg</string>
+
+    <string name="result_label">YOUR BMI</string>
+
+    <string name="category_underweight">Underweight</string>
+    <string name="category_normal">Normal</string>
+    <string name="category_overweight">Overweight</string>
+    <string name="category_obese">Obese</string>
+
+    <string name="advice_underweight">Your BMI is below 18.5. Eating more regularly and adding strength work usually helps.</string>
+    <string name="advice_normal">Your BMI is between 18.5 and 24.9, which is the healthy range for most adults.</string>
+    <string name="advice_overweight">Your BMI is between 25 and 29.9. Regular activity and smaller portions move this down.</string>
+    <string name="advice_obese">Your BMI is 30 or above. It is worth talking to a doctor about a plan that fits you.</string>
+
+    <string name="scale_reference">Under 18.5  Underweight\n18.5 to 24.9  Normal\n25.0 to 29.9  Overweight\n30.0 and above  Obese</string>
+    <string name="disclaimer">BMI is a rough screening number. It does not account for muscle, age or body shape, so it is not a diagnosis.</string>
+</resources>

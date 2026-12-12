@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sign-Up App</string>
+    <string name="cd_app_logo">App logo</string>
+
+    <string name="screen_title">Create your account</string>
+    <string name="screen_subtitle">It takes under a minute. Every field is checked before the form is accepted.</string>
+
+    <string name="hint_name">Full name</string>
+    <string name="hint_email">Email address</string>
+    <string name="hint_phone">Mobile number</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="country_code">+91</string>
+    <string name="helper_password">At least 8 characters, with a letter and a number</string>
+
+    <string name="terms_label">I agree to the Terms of Service and the Privacy Policy</string>
+    <string name="action_sign_up">Create account</string>
+
+    <string name="error_name_required">Enter your full name</string>
+    <string name="error_name_short">Name must be at least 3 characters</string>
+    <string name="error_name_characters">Use letters only, without digits or symbols</string>
+    <string name="error_email_required">Enter your email address</string>
+    <string name="error_email_format">That does not look like a valid email address</string>
+    <string name="error_phone_required">Enter your mobile number</string>
+    <string name="error_phone_format">Enter a 10 digit number starting with 6, 7, 8 or 9</string>
+    <string name="error_password_required">Choose a password</string>
+    <string name="error_password_short">Password must be at least 8 characters</string>
+    <string name="error_password_digit">Add at least one number</string>
+    <string name="error_password_letter">Add at least one letter</string>
+    <string name="error_confirm_required">Re-enter your password</string>
+    <string name="error_confirm_mismatch">The two passwords do not match</string>
+    <string name="error_terms">Please accept the terms to continue</string>
+
+    <string name="welcome_greeting">Welcome, %1$s</string>
+    <string name="welcome_subtitle">Your account has been created.</string>
+    <string name="label_email">EMAIL</string>
+    <string name="label_phone">MOBILE</string>
+    <string name="phone_with_code">+91 %1$s</string>
+    <string name="action_done">Done</string>
+</resources>

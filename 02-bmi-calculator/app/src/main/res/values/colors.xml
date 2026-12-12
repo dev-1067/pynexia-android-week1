@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#0F6A8B</color>
+
+    <color name="surface_background">#F3F6F9</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_stroke">#DCE4EC</color>
+    <color name="text_primary">#0B2E4A</color>
+    <color name="text_secondary">#5A6E7D</color>
+
+    <color name="category_underweight">#E08A1E</color>
+    <color name="category_normal">#1F9D63</color>
+    <color name="category_overweight">#E07A3A</color>
+    <color name="category_obese">#D2452F</color>
+
+    <color name="icon_background">#0F6A8B</color>
+</resources>

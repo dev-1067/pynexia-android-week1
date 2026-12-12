@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Simple Login App</string>
+    <string name="cd_app_logo">App logo</string>
+
+    <string name="login_title">Sign in</string>
+    <string name="login_subtitle">Enter your email and password to continue.</string>
+    <string name="hint_email">Email address</string>
+    <string name="hint_password">Password</string>
+    <string name="action_login">Sign in</string>
+
+    <string name="error_email_required">Enter your email address</string>
+    <string name="error_email_format">That does not look like a valid email address</string>
+    <string name="error_password_required">Enter your password</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+    <string name="error_wrong_credentials">Email or password is incorrect. Please try again.</string>
+
+    <string name="demo_title">DEMO ACCOUNT</string>
+    <string name="demo_credentials">demo@pynexia.com\nPynexia@2026</string>
+    <string name="action_fill_demo">Fill these in</string>
+
+    <string name="home_title">Signed in</string>
+    <string name="home_signed_in_label">ACCOUNT</string>
+    <string name="action_logout">Log out</string>
+</resources>

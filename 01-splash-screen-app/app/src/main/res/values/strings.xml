@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Splash Screen App</string>
+    <string name="tagline">Android UI Fundamentals</string>
+    <string name="version_label">Version 1.0</string>
+    <string name="cd_app_logo">App logo</string>
+
+    <string name="main_heading">You are in.</string>
+    <string name="main_subheading">The splash screen finished its delay and started this activity with an explicit Intent.</string>
+
+    <string name="lifecycle_title">Activity lifecycle</string>
+    <string name="lifecycle_hint">Leave the app and come back, or rotate the screen, to see the callbacks fire.</string>
+    <string name="log_empty">Waiting for callbacks…</string>
+    <string name="log_line">%1$s  %2$s()</string>
+    <string name="clear_log">Clear</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#15603F</color>
+
+    <color name="surface_background">#F2F7F4</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_stroke">#D8E5DE</color>
+    <color name="text_primary">#0E2C1E</color>
+    <color name="text_secondary">#5B6F65</color>
+    <color name="error">#C62828</color>
+    <color name="error_background">#FDECEA</color>
+
+    <color name="icon_background">#15603F</color>
+</resources>
