@@ -1,6 +1,7 @@
 package com.devaansh.splashscreenapp
 
 import android.content.Intent
+import android.os.Build
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
@@ -31,7 +32,27 @@ class SplashActivity : AppCompatActivity() {
     private val navigateToMain = Runnable {
         startActivity(Intent(this, MainActivity::class.java))
         finish()
-        overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out)
+        crossFadeToNextScreen()
+    }
+
+    /**
+     * Cross-fades into the next screen.
+     *
+     * API 34 replaced [overridePendingTransition] with `overrideActivityTransition`,
+     * so both are kept: the new call where it exists, the old one on the older
+     * devices this app still supports down to `minSdk 24`.
+     */
+    @Suppress("DEPRECATION")
+    private fun crossFadeToNextScreen() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+            overrideActivityTransition(
+                OVERRIDE_TRANSITION_OPEN,
+                android.R.anim.fade_in,
+                android.R.anim.fade_out,
+            )
+        } else {
+            overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out)
+        }
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {

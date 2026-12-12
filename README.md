@@ -28,9 +28,16 @@ All four projects share the same configuration:
 2. Wait for the Gradle sync to finish; it downloads the SDK pieces it needs.
 3. Press Run on an emulator or a connected device.
 
-The Gradle wrapper is not committed. Android Studio creates it on first open,
-after which `gradlew assembleDebug` and `gradlew test` work from the command
-line inside each project folder.
+Each project ships the Gradle wrapper, so from the command line inside a
+project folder:
+
+```
+gradlew assembleDebug      # build the debug APK
+gradlew test               # run the unit tests
+```
+
+Gradle 8.14, via the committed wrapper. Needs a JDK 17 and an Android SDK with
+platform 34 and build-tools 34.0.0; Android Studio supplies both.
 
 ## Tests
 
@@ -43,8 +50,8 @@ Android framework:
 | Sign-Up App | name, phone, password and confirmation rules |
 | Simple Login App | credential matching, including case handling |
 
-Run them from Android Studio (right-click the `test` source set -> Run),
-or with `gradlew test` once the wrapper exists.
+Run them with `gradlew test` inside a project folder, or from Android Studio by
+right-clicking the `test` source set.
 
 ## A note on how these are written
 
